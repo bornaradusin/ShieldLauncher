@@ -22,6 +22,7 @@ A fast, ad-free home screen for the NVIDIA Shield TV (and other Android TV boxes
 - **Updates from GitHub:** a note on Home when there's a new version. One press downloads and installs it, then deletes the download.
 
 **[The wiki](https://github.com/bornaradusin/ShieldLauncher/wiki)** has everything: installing, every screen, and troubleshooting.
+
 <p align="right">
   <a href="https://www.buymeacoffee.com/bornaradusin">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="140">
